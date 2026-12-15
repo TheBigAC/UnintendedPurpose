@@ -13,7 +13,7 @@ public class WeepingAngel : MonoBehaviour
     public Transform player;
 
     //The AI's Animator component
-    public Animator aiAnim;
+    //public Animator aiAnim;
 
     //The AI's destination
     Vector3 dest;
@@ -48,9 +48,9 @@ public class WeepingAngel : MonoBehaviour
             ai.speed = 0; //The AI's speed will equal to 0
 
             //If the player object is active,
-            if(player.gameObject.active == true)
+            if(player.gameObject.activeSelf == true)
             {
-                aiAnim.speed = 0; //The AI'S animation speed will be set to 0
+               // aiAnim.speed = 0; //The AI'S animation speed will be set to 0
             }
             ai.SetDestination(transform.position); //The AI's destination will be set to themselves to stop a delay in the movement stopping
         }
@@ -59,7 +59,7 @@ public class WeepingAngel : MonoBehaviour
         if (!GeometryUtility.TestPlanesAABB(planes, this.gameObject.GetComponent<Renderer>().bounds))
         {
             ai.speed = aiSpeed; //The AI's speed will equal to the value of aiSpeed
-            aiAnim.speed = 1; //The AI's animation speed will be set to 1
+            //aiAnim.speed = 1; //The AI's animation speed will be set to 1
             dest = player.position; //dest will equal to the player's position
             ai.destination = dest; //The AI's destination will equal to dest
 
@@ -67,7 +67,7 @@ public class WeepingAngel : MonoBehaviour
             if(distance <= catchDistance)
             {
                 player.gameObject.SetActive(false); //The player object will be set false
-                aiAnim.Play("jumpscareee");
+                //aiAnim.Play("jumpscareee");
                 StartCoroutine(killPlayer()); //The killPlayer() coroutine will start
             }
         }
