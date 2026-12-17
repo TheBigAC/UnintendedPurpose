@@ -9,9 +9,18 @@ EditorBuildSettings:
     path: Assets/IotSampleProject/Scenes/IotOffice.unity
     guid: 8a55c93e2bbf518489cd81066771548c
   - enabled: 1
+    path: Assets/Scenes/Start.unity
+    guid: f4a7162927925e04b9febde6cb90ce33
+  - enabled: 1
+    path: Assets/Scenes/alans scene.unity
+    guid: 821cb867396360a4186523ebe969e8b9
+  - enabled: 1
     path: Assets/Scenes/Jakes.unity
     guid: 70bac2f45b91d2c4fb73be4856832b63
   - enabled: 1
+    path: Assets/Scenes/Death.unity
+    guid: 7f01d8c2d20e0b0459766d63c160c5a8
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
