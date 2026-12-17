@@ -839,6 +839,11 @@ MonoBehaviour:
   text: {fileID: 1991317796}
   collectablesToGather: 4
   levelToLoad: alans scene
+--- !u!4 &125879680 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 937451010987979973, guid: 035bf1ba97d19214580cfe6f5a29fdc3, type: 3}
+  m_PrefabInstance: {fileID: 742085797}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &126044010
 GameObject:
   m_ObjectHideFlags: 0
@@ -6413,7 +6418,7 @@ PrefabInstance:
     - target: {fileID: 9088643477605165708, guid: 54923c06e4908814d9c64467549e0637, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 1860084370}
+      objectReference: {fileID: 125879680}
     - target: {fileID: 9088643477605165708, guid: 54923c06e4908814d9c64467549e0637, type: 3}
       propertyPath: playerCam
       value: 
@@ -11283,11 +11288,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 77.92709, y: 345, z: 74.67551}
   m_Center: {x: -38.96337, y: 172.5, z: 4.8602886}
---- !u!4 &1860084370 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6556307555316582679, guid: 035bf1ba97d19214580cfe6f5a29fdc3, type: 3}
-  m_PrefabInstance: {fileID: 742085797}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1869864766 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6270169553887853973, guid: aab09a2816b91404da608a987d51af42, type: 3}
