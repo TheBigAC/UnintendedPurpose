@@ -6,6 +6,7 @@ TagManager:
   tags:
   - CinemachineTarget
   - boxpiece
+  - Collectable
   layers:
   - Default
   - TransparentFX

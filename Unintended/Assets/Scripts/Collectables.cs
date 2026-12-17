@@ -29,7 +29,7 @@ public class Collectables : MonoBehaviour
 		{
 			collectableCount++;
 			Object.Destroy((Object)(object)((Component)collision).gameObject);
-			text.text = "Collectables: " + collectableCount;
+			text.text = "Pieces: " + collectableCount;
 			Debug.Log((object)(((Object)((Component)this).gameObject).name + " Gathered " + collectableCount + " and need " + collectablesToGather));
 			if (collectableCount >= collectablesToGather)
 			{

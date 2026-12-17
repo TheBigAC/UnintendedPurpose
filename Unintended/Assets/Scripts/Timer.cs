@@ -19,7 +19,9 @@ public class Timer : MonoBehaviour
 	private void Update()
 	{
 		totalTime += Time.deltaTime;
-		text.text = totalTime.ToString();
+		//totalTime = Mathf.RoundToInt(totalTime);
+		text.text = "Time left:" + Mathf.RoundToInt(totalTime).ToString() + "/120";
+
 		if (survivalTime < totalTime)
 		{
 			Debug.Log((object)"you win!");
