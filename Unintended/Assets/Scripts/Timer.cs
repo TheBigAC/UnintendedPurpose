@@ -20,7 +20,7 @@ public class Timer : MonoBehaviour
 	{
 		totalTime += Time.deltaTime;
 		//totalTime = Mathf.RoundToInt(totalTime);
-		text.text = "Time left:" + Mathf.RoundToInt(totalTime).ToString() + "/120";
+		text.text = "Time left:" + Mathf.RoundToInt(totalTime).ToString() + "/200";
 
 		if (survivalTime < totalTime)
 		{
